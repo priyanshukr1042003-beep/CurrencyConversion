@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Currency Converter
 
 A modern and responsive Currency Converter web application built using **React** and **Vite**. The application allows users to convert currencies in real time using live exchange rate data from a currency exchange API.
@@ -104,3 +105,7 @@ Through this project, I gained hands-on experience with:
 Priyanshu Kumar
 
 Feel free to fork the repository, raise issues, and submit pull requests.
+=======
+# currencyCoverter
+Built a currency conversion application that fetches live exchange rates through APIs and converts values between different currencies. Utilized React Hooks and custom hooks for state management and API integration while providing a responsive and user-friendly interface.
+>>>>>>> d31f58ffce33474a9c4fd25e51facc0c682077fc
